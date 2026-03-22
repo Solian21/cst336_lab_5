@@ -2,3 +2,24 @@ body {
     text-align: center;
 }
 
+#home-solar-img {
+    padding: 10px;
+}
+
+#nasapod-img {
+    padding: 10px;
+    width: 50%;
+}
+
+footer p{
+    transform: scale(1.25); 
+}
+
+#footer-div {
+    padding: 10px;
+}
+
+#planet-container {
+    padding: 10px;
+}
+

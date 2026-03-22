@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include('partials/head.ejs') %>
+
+<body>
+    <h1 class="bg-info text-white p-3 m-0"> The Solar System </h1>
+
+    <%- include('partials/navbar.ejs') %>
+
+    <div class="container-fluid row">
+        
+        <div class="card p-4 col">
+            <h2><%= info %></h2>
+            <span><strong>Definition:</strong> <%= def %></span>
+        </div>
+
+        <div class="card p-4 col">
+            <img src="<%=imgURL%>">
+            <!-- Image Links do not exist -->
+        </div>
+
+    </div>
+    <%- include('partials/footer.ejs') %>
+</body>

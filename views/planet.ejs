@@ -5,13 +5,11 @@
 
 
 <body>
-    <h1 class="bg-info text-white p-3 m-0"> The Solar System </h1>
-
     <%- include('partials/navbar.ejs') %>
 
     <div id="planet-container" class="container-fluid row">
         
-        <div class="card p-4 col">
+        <div id="planet-text-div" class="card p-4 col">
             <h2> <%= planet %> </h2>
             <p><%= planetInfo.description %></p>
             <p>Distance from sun: <%= planetInfo.distanceFromSun %></p>
@@ -23,7 +21,7 @@
         </div>
 
 
-        <div class="card p-4 col">
+        <div id="planet-img-div" class="card p-4 col">
             <img src="<%=planetInfo.image %>">
             <!-- Mars Img not found -->
             <!-- Jupiter Img not found -->

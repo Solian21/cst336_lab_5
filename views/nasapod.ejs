@@ -5,11 +5,19 @@
 
 
 <body>
-    <h1 class="bg-info text-white p-3 m-0"> The Solar System </h1>
 
     <%- include('partials/navbar.ejs') %>
-    
-    <img id="nasapod-img" src="<%= url%>">"
+    <div id="video-div" class="container-fluid row">
+        <div class="card p-4 col">
+            <strong>Title: </strong><%= title %>
+            <strong>Date: </strong><%= date %>
+            <p><strong>Description: </strong><%= des %></p>
+        </div>
+        <div id="nasapod-video" class="card p-4 col">
+            <video src="<%= url %>" autoplay muted loop></video>
+            <!-- <img src="<%= url %>" alt="NASA Picture of the Day"> -->
+        </div>
+    </div>
     <%- include('partials/footer.ejs') %>
 
 </body>

@@ -4,9 +4,10 @@
 <%- include('partials/head.ejs') %>
 
 <body>
-    <h1 class="bg-info text-white p-3 m-0"> The Solar System </h1>
     <%- include('partials/navbar.ejs') %>
-    <img id="home-solar-img" src="<%= url %>" alt="Random Solar System Image">
+    <div id="solar-img-div">
+        <img id="home-solar-img" src="<%= url %>" alt="Random Solar System Image">
+    </div>
     <%- include('partials/footer.ejs') %>
 </body>
 

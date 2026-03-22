@@ -1,25 +1,68 @@
 body {
     text-align: center;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
 }
 
 #home-solar-img {
     padding: 10px;
+    width: 40%;
+    height: auto;
+    justify-self: center;
+}   
+#solar-img-div {
+    display: flex;
+    justify-content: center;
 }
 
-#nasapod-img {
+#nasapod-video {
     padding: 10px;
     width: 50%;
+    display: block;
 }
-
 footer p{
     transform: scale(1.25); 
 }
 
 #footer-div {
     padding: 10px;
+    width: 100%;
 }
 
 #planet-container {
-    padding: 10px;
+    margin-top: 10px;
 }
 
+#csumb-logo {
+    width: 100px;
+    background-color: rgb(200, 200, 200);
+    border-radius: 10px;
+}
+
+#planet-img-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#planet-img-div img{
+    width: 75%;
+}
+
+#planet-text-div {
+    display: flex;
+    justify-content: center;
+}
+
+#video-div {
+    display: flex;
+    justify-content: center;
+}
+
+#asteroid-container {
+    display: flex;
+    justify-content: center;
+}
